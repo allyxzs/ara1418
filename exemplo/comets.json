@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "name": "C/2026 A1 (Fictional)",
+      "abs_mag": 6.0,
+      "slope_n": 4.0,
+      "r_au": 1.0,
+      "delta_au": 0.7,
+      "elongation_deg": 110,
+      "moon_illum": 0.15
+    },
+    {
+      "name": "C/2025 K2 (Fictional)",
+      "abs_mag": 8.5,
+      "slope_n": 3.5,
+      "r_au": 1.3,
+      "delta_au": 1.0,
+      "elongation_deg": 85,
+      "moon_illum": 0.4
+    },
+    {
+      "name": "12P/Fictional",
+      "abs_mag": 10.0,
+      "slope_n": 4.0,
+      "r_au": 0.95,
+      "delta_au": 1.3,
+      "elongation_deg": 50,
+      "moon_illum": 0.85
+    }
+  ]
+}
