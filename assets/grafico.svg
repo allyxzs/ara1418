@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360">
+<rect width="760" height="360" fill="#0a1626"/>
+<text x="30" y="40" font-family="sans-serif" font-size="20" fill="#eef6ff">ARA 1418 Comet Watch — estimated tail (degrees)</text>
+<text x="30" y="102" font-family="sans-serif" font-size="15" fill="#b9d2e8">C/2026 A1 (Fictional)</text>
+<rect x="230" y="80" width="480.0" height="30" rx="8" fill="#67e8f9"/>
+<text x="722.0" y="102" font-family="sans-serif" font-size="15" fill="#eef6ff">5.32° · mag 5.23</text>
+<text x="30" y="188" font-family="sans-serif" font-size="15" fill="#b9d2e8">C/2025 K2 (Fictional)</text>
+<rect x="230" y="166" width="109.2" height="30" rx="8" fill="#67e8f9"/>
+<text x="351.2" y="188" font-family="sans-serif" font-size="15" fill="#eef6ff">1.21° · mag 9.50</text>
+<text x="30" y="274" font-family="sans-serif" font-size="15" fill="#b9d2e8">12P/Fictional</text>
+<rect x="230" y="252" width="65.0" height="30" rx="8" fill="#67e8f9"/>
+<text x="307.0" y="274" font-family="sans-serif" font-size="15" fill="#eef6ff">0.72° · mag 10.35</text>
+</svg>
